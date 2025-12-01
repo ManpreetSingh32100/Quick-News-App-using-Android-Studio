@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "441401169015",
+    "project_id": "news-insights-2313d",
+    "storage_bucket": "news-insights-2313d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:441401169015:android:291d931991631cb51ee272",
+        "android_client_info": {
+          "package_name": "com.example.mantannewswave"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-G0qFjE9GIl4912O5y6uZoPdDxFKFemc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
